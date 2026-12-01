@@ -3,6 +3,7 @@ import project2Icon from "../assets/project2.png";
 import smartMCQImage from "../assets/SmartMCQ Checker.png";
 import tripWeaverImage from "../assets/TripWeaver.jpeg";
 import identityVerificationImage from "../assets/IdentityVerificationSystem.jpeg";
+import hostelManagementImage from "../assets/HostelAccommodation.jpeg";
 import skillsInternationalWelcomeImage from "../assets/desktop1 (1).jpeg";
 import skillsInternationalDashboardImage from "../assets/desktop1 (2).jpeg";
 import skillsInternationalLoginImage from "../assets/desktop1 (3).jpeg";
@@ -223,7 +224,7 @@ const portfolioData = {
       plannedFeatures: ["Backend API and database persistence integration"],
       contribution:
         "Set up the React/Vite frontend and developed interfaces for hostel-related workflows.",
-      image: "",
+      image: hostelManagementImage,
       imageAlt: "Hostel Accommodation Management System project preview",
       techStack: ["React", "Vite", "JavaScript"],
       repoUrl:
