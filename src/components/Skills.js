@@ -1,20 +1,70 @@
 import React from "react";
+import portfolioData from "../data/portfolioData";
+import { CodeIcon, DatabaseIcon, TerminalIcon } from "./Icons";
+import "../styles/Skills.css";
+
+const categoryIcons = {
+  code: CodeIcon,
+  terminal: TerminalIcon,
+  database: DatabaseIcon,
+};
 
 function Skills() {
+  const { skillCategories } = portfolioData;
+
   return (
-    <section id="skills" className="section hidden">
-      <h2>Skills</h2>
-      <div className="skills-buttons">
-        <button className="skill-btn">HTML</button>
-        <button className="skill-btn">JavaScript</button>
-        <button className="skill-btn">CSS</button>
-        <button className="skill-btn">SQL</button>
-        <button className="skill-btn">SSMS</button>
-        <button className="skill-btn">Java</button>
-        <button className="skill-btn">React.js</button>
-        <button className="skill-btn">Python</button>
-        <button className="skill-btn">C#</button>
-        <button className="skill-btn">Git & GitHub</button>
+    <section
+      id="skills"
+      className="section-shell reveal"
+      aria-labelledby="skills-heading"
+    >
+      <div className="container">
+        <div className="section-header">
+          <span className="section-eyebrow">Technical Toolkit</span>
+          <h2 id="skills-heading" className="section-title">
+            Skills
+          </h2>
+          <p className="section-subtitle">
+            Core languages, frameworks, and tools I use across web, software,
+            and database development.
+          </p>
+        </div>
+
+        <div className="skills-grid">
+          {skillCategories.map((category) => {
+            const IconComponent = categoryIcons[category.icon] || CodeIcon;
+            return (
+              <article
+                key={category.id}
+                className="glass-card skill-category-card"
+              >
+                <div className="skill-category-top">
+                  <div className="skill-category-heading">
+                    <span className="skill-icon-box">
+                      <IconComponent size={20} />
+                    </span>
+                    <h3 className="skill-category-title">{category.title}</h3>
+                  </div>
+                  <span
+                    className="skill-count"
+                    aria-label={`${category.items.length} skills`}
+                  >
+                    {category.items.length}
+                  </span>
+                </div>
+
+                <ul className="skill-list">
+                  {category.items.map((skill) => (
+                    <li key={skill} className="skill-item">
+                      <span className="skill-dot" aria-hidden="true" />
+                      <span>{skill}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            );
+          })}
+        </div>
       </div>
     </section>
   );

@@ -1,42 +1,95 @@
 import React from "react";
-import project1Icon from '../assets/Project1.jpeg';
-import project2Icon from '../assets/project2.png';
-import project3Icon from '../assets/project3.jpeg';
+import portfolioData from "../data/portfolioData";
+import { ExternalLinkIcon, GitHubIcon } from "./Icons";
+import "../styles/Projects.css";
 
 function Projects() {
+  const { projects } = portfolioData;
+
   return (
-    <section id="projects" className="section hidden">
-      <h2>Projects</h2>
-      <div className="project-list">
-        <div className="project-card">
-          <img src={project1Icon} alt="Portfolio Website" />
-          <h3>Portfolio Website</h3>
-          <p>
-            A personal portfolio showcasing my skills, projects, and contact
-            information. Built with React and CSS for smooth transitions and
-            animations.
+    <section
+      id="projects"
+      className="section-shell reveal"
+      aria-labelledby="projects-heading"
+    >
+      <div className="container">
+        <div className="section-header">
+          <span className="section-eyebrow">Selected Work</span>
+          <h2 id="projects-heading" className="section-title">
+            Projects
+          </h2>
+          <p className="section-subtitle">
+            Web and desktop software projects built with React, JavaScript, C#,
+            and SQL Server.
           </p>
         </div>
-        <div className="project-card">
-          <img src={project2Icon} alt="Bookstore Website" />
-          <h3>Bookstore Website</h3>
-          <p>
-            A fully responsive bookstore website developed using HTML, 
-            CSS, and JavaScript, with support for both dark and light modes. 
-            The site includes interactive book listings, category filtering, 
-            and a clean UI design that adapts to all devices for an enhanced user experience.
-          </p>
-        </div>
-        <div className="project-card">
-          <img src={project3Icon} alt="Desktop App" />
-          <h3>Desktop App</h3>
-          <p>
-            A C# desktop application built in Visual Studio with SQL Server Management Studio (SSMS) 
-            as the backend database. The application supports CRUD 
-            (Create, Read, Update, Delete) operations, user-friendly forms, 
-            and efficient data management, 
-            demonstrating practical desktop software development skills.
-          </p>
+
+        <div className="projects-grid">
+          {projects.map((project) => {
+            const hasLinks = Boolean(project.repoUrl || project.liveUrl);
+
+            return (
+              <article
+                key={project.id}
+                className="glass-card portfolio-project-card"
+              >
+                <div className="project-media">
+                  <img
+                    src={project.image}
+                    alt={project.imageAlt || project.title}
+                    className="project-image"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+
+                <div className="project-body">
+                  <h3 className="project-title">{project.title}</h3>
+                  <p className="project-description">{project.description}</p>
+
+                  {project.techStack?.length > 0 && (
+                    <ul
+                      className="project-tags"
+                      aria-label={`${project.title} technologies`}
+                    >
+                      {project.techStack.map((tech) => (
+                        <li key={tech} className="tag">
+                          {tech}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+
+                  {hasLinks && (
+                    <div className="project-links">
+                      {project.repoUrl && (
+                        <a
+                          href={project.repoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="project-link"
+                        >
+                          <GitHubIcon size={15} />
+                          <span>Source Code</span>
+                        </a>
+                      )}
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="project-link project-link-primary"
+                        >
+                          <ExternalLinkIcon size={15} />
+                          <span>Live Demo</span>
+                        </a>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>
