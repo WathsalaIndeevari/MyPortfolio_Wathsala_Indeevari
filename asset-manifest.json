@@ -1,20 +1,23 @@
 {
   "files": {
-    "main.css": "/MyPortfolio_Wathsala_Indeevari/static/css/main.96cfc6f5.css",
-    "main.js": "/MyPortfolio_Wathsala_Indeevari/static/js/main.4a4fec33.js",
+    "main.css": "/MyPortfolio_Wathsala_Indeevari/static/css/main.623dbf87.css",
+    "main.js": "/MyPortfolio_Wathsala_Indeevari/static/js/main.b9eb3cd7.js",
     "static/js/453.4280ab34.chunk.js": "/MyPortfolio_Wathsala_Indeevari/static/js/453.4280ab34.chunk.js",
-    "static/media/project2.png": "/MyPortfolio_Wathsala_Indeevari/static/media/project2.b831fcbd139c7dad9d73.png",
-    "static/media/proPic.jpg": "/MyPortfolio_Wathsala_Indeevari/static/media/proPic.a335433dfc96bbe23242.jpg",
-    "static/media/project3.jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/project3.7ebf4b4220ea2d80bfc5.jpeg",
-    "static/media/github.png": "/MyPortfolio_Wathsala_Indeevari/static/media/github.3ec1206f03c57fd9ddef.png",
-    "static/media/Project1.jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/Project1.9ebbb2e0300acac71091.jpeg",
+    "static/media/SmartMCQ Checker.png": "/MyPortfolio_Wathsala_Indeevari/static/media/SmartMCQ Checker.301b6886cb4f6a95212d.png",
+    "static/media/project2.png": "/MyPortfolio_Wathsala_Indeevari/static/media/project2.d6afd45703511b20fc9e.png",
+    "static/media/proPic.jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/proPic.6bb032392e0750a5cf4f.jpeg",
+    "static/media/desktop1 (2).jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/desktop1 (2).7cb1ad860d6df6499562.jpeg",
+    "static/media/TripWeaver.jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/TripWeaver.41ba59d61d1e67eaf565.jpeg",
+    "static/media/IdentityVerificationSystem.jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/IdentityVerificationSystem.c2b60193c2df552bf9c1.jpeg",
+    "static/media/desktop1 (1).jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/desktop1 (1).158727ad4f124b1bd4cf.jpeg",
+    "static/media/desktop1 (3).jpeg": "/MyPortfolio_Wathsala_Indeevari/static/media/desktop1 (3).016c7456c1354770b05c.jpeg",
     "index.html": "/MyPortfolio_Wathsala_Indeevari/index.html",
-    "main.96cfc6f5.css.map": "/MyPortfolio_Wathsala_Indeevari/static/css/main.96cfc6f5.css.map",
-    "main.4a4fec33.js.map": "/MyPortfolio_Wathsala_Indeevari/static/js/main.4a4fec33.js.map",
+    "main.623dbf87.css.map": "/MyPortfolio_Wathsala_Indeevari/static/css/main.623dbf87.css.map",
+    "main.b9eb3cd7.js.map": "/MyPortfolio_Wathsala_Indeevari/static/js/main.b9eb3cd7.js.map",
     "453.4280ab34.chunk.js.map": "/MyPortfolio_Wathsala_Indeevari/static/js/453.4280ab34.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.96cfc6f5.css",
-    "static/js/main.4a4fec33.js"
+    "static/css/main.623dbf87.css",
+    "static/js/main.b9eb3cd7.js"
   ]
 }
