@@ -6,6 +6,7 @@ import {
   FacebookIcon,
   GitHubIcon,
   LinkedInIcon,
+  MediumIcon,
 } from "./Icons";
 import "../styles/Footer.css";
 
@@ -13,6 +14,7 @@ const socialIcons = {
   facebook: FacebookIcon,
   github: GitHubIcon,
   linkedin: LinkedInIcon,
+  medium: MediumIcon,
 };
 
 function Footer() {
@@ -61,7 +63,7 @@ function Footer() {
           <p className="footer-copyright">
             &copy; {currentYear} {siteMeta.copyrightOwner}. All rights reserved.
           </p>
-          <a href="#about" className="footer-top-link">
+          <a href="#hero" className="footer-top-link">
             <span>Back to top</span>
             <ArrowUpIcon size={15} />
           </a>

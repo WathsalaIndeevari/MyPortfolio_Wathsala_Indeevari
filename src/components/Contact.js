@@ -7,6 +7,7 @@ import {
   GitHubIcon,
   LinkedInIcon,
   MailIcon,
+  MediumIcon,
   PhoneIcon,
 } from "./Icons";
 import "../styles/Contact.css";
@@ -14,15 +15,14 @@ import "../styles/Contact.css";
 const socialIconMap = {
   linkedin: LinkedInIcon,
   github: GitHubIcon,
+  medium: MediumIcon,
 };
 
 function Contact() {
   const { contact } = portfolioData;
   const [copied, setCopied] = useState(false);
 
-  const primarySocials = (contact.socials || []).filter(
-    (item) => item.id === "linkedin" || item.id === "github"
-  );
+  const primarySocials = (contact.socials || []).filter((item) => item.primary);
 
   useEffect(() => {
     if (!copied) return undefined;
@@ -70,25 +70,35 @@ function Contact() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-eyebrow">Get In Touch</span>
           <h2 id="contact-heading" className="section-title">
-            Contact
+            {contact.heading}
           </h2>
+          <p className="section-subtitle">{contact.subheading}</p>
         </div>
 
         <div className="contact-grid">
           <div className="glass-card contact-panel">
-            <div>
-              <p className="contact-intro">{contact.intro}</p>
-              <p className="contact-note">
-                Reach out directly via email, phone, or connect with me on
-                LinkedIn and GitHub.
-              </p>
+            <div className="contact-copy">
+              {contact.description.map((paragraph, index) => (
+                <p className="contact-intro" key={index}>
+                  {paragraph}
+                </p>
+              ))}
             </div>
+
+            {contact.email && (
+              <a
+                href={`mailto:${contact.email}`}
+                className="btn btn-primary contact-email-cta"
+              >
+                <MailIcon size={18} />
+                <span>Send Me an Email</span>
+              </a>
+            )}
 
             {primarySocials.length > 0 && (
               <div className="contact-socials">
-                {primarySocials.map((social, idx) => {
+                {primarySocials.map((social) => {
                   const IconComponent =
                     socialIconMap[social.id] || ExternalLinkIcon;
                   return (
@@ -97,9 +107,7 @@ function Contact() {
                       href={social.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`contact-social-link${
-                        idx === 0 ? " contact-social-primary" : ""
-                      }`}
+                      className="contact-social-link"
                     >
                       <IconComponent size={18} />
                       <span>{social.label}</span>

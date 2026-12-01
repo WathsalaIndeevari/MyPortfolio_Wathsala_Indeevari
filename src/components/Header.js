@@ -78,7 +78,7 @@ function Header() {
       <header className={`site-header${isScrolled ? " is-scrolled" : ""}`}>
         <div className="container header-inner">
           <a
-            href="#about"
+            href="#hero"
             className="site-logo"
             onClick={() => handleLinkClick("about")}
           >

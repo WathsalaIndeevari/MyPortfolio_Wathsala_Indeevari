@@ -16,7 +16,7 @@ function Achievements() {
         <div className="section-header">
           <span className="section-eyebrow">Milestones &amp; Recognition</span>
           <h2 id="achievements-heading" className="section-title">
-            Achievements
+            Certifications &amp; Awards
           </h2>
           <p className="section-subtitle">
             Certifications, competitions, university activities, and key

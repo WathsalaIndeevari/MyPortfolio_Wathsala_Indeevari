@@ -1,6 +1,11 @@
 import proPicIcon from "../assets/proPic.jpeg";
 import project2Icon from "../assets/project2.png";
-
+import smartMCQImage from "../assets/SmartMCQ Checker.png";
+import tripWeaverImage from "../assets/TripWeaver.jpeg";
+import identityVerificationImage from "../assets/IdentityVerificationSystem.jpeg";
+import skillsInternationalWelcomeImage from "../assets/desktop1 (1).jpeg";
+import skillsInternationalDashboardImage from "../assets/desktop1 (2).jpeg";
+import skillsInternationalLoginImage from "../assets/desktop1 (3).jpeg";
 /**
  * Central portfolio content configuration.
  * Edit values here to update text, skills, projects, education, certifications,
@@ -9,7 +14,7 @@ import project2Icon from "../assets/project2.png";
 const portfolioData = {
   siteMeta: {
     brandName: "Wathsala Indeevari",
-    roleTitle: "Software Engineer Intern | Full-Stack Development Intern",
+    roleTitle: "Computing Undergraduate | Software Engineering & AI Enthusiast",
     copyrightOwner: "Wathsala Indeevari",
     repositoryUrl:
       "https://github.com/WathsalaIndeevari/MyPortfolio_Wathsala_Indeevari",
@@ -20,19 +25,33 @@ const portfolioData = {
     { id: "skills", label: "Skills", href: "#skills" },
     { id: "projects", label: "Projects", href: "#projects" },
     { id: "education", label: "Education", href: "#education" },
-    { id: "achievements", label: "Awards & Certs", href: "#achievements" },
+    {
+      id: "achievements",
+      label: "Certifications & Awards",
+      href: "#achievements",
+    },
     { id: "volunteering", label: "Volunteering", href: "#volunteering" },
     { id: "contact", label: "Contact", href: "#contact" },
   ],
 
   hero: {
-    greeting: "Hello,",
-    name: "I'm Wathsala Indeevari",
-    role: "Software Engineer Intern | Full-Stack Development Intern",
-    bio: "I am a BSc (Hons) Computing and Information Systems undergraduate at Sabaragamuwa University of Sri Lanka seeking Software Engineering and Full-Stack Development internship opportunities. Alongside building responsive web interfaces and full-stack applications, I have hands-on project experience applying Artificial Intelligence, Generative AI, Agentic AI (MCP), and Computer Vision to practical, user-focused software.",
-    location: "Sri Lanka",
+    name: "Hi, I'm Wathsala Indeevari.",
+    role: "Computing Undergraduate | Software Engineering & AI Enthusiast",
+    introduction: [
+      "I'm a BSc (Hons) Computing and Information Systems undergraduate at Sabaragamuwa University of Sri Lanka, passionate about building practical software solutions and exploring emerging technologies.",
+      "My interests span full-stack development, Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, and Computer Vision. Through individual and collaborative projects, I enjoy turning ideas into functional applications while continuously learning and experimenting with new technologies.",
+      "Currently exploring opportunities in Software Engineering, Full-Stack Development, and AI-related fields.",
+    ],
     profileImage: proPicIcon,
     profileImageAlt: "Wathsala Indeevari",
+  },
+
+  about: {
+    description: [
+      "I'm a curious and motivated Computing undergraduate who enjoys exploring how technology can solve real-world problems. I have a particular interest in software engineering and the intersection of Artificial Intelligence and application development.",
+      "Through academic and personal projects, I've explored responsive web development, backend integration, computer vision, machine learning, and AI-powered applications. I'm especially interested in Generative AI and Agentic AI, and how emerging technologies can be transformed into useful software solutions.",
+      "I value continuous learning, creative problem-solving, and collaboration. I'm always looking for opportunities to strengthen my technical skills, work on meaningful projects, and grow as a developer.",
+    ],
   },
 
   profileHighlights: {
@@ -44,12 +63,7 @@ const portfolioData = {
       "Communication",
     ],
     languages: ["Sinhala", "English"],
-    interests: [
-      "Reading",
-      "Hiking",
-      "Graphic Design",
-      "Technology Exploration",
-    ],
+    interests: ["Reading", "Hiking", "Technology Exploration"],
   },
 
   /**
@@ -74,13 +88,13 @@ const portfolioData = {
     {
       id: "frontend",
       title: "Frontend Development",
-      icon: "code",
+      icon: "monitor",
       items: ["React.js", "Vite", "HTML5", "CSS3", "Responsive UI Design"],
     },
     {
       id: "backend",
       title: "Backend Development & APIs",
-      icon: "terminal",
+      icon: "server",
       items: [
         "Node.js",
         "Express.js",
@@ -94,7 +108,7 @@ const portfolioData = {
     {
       id: "genai-agentic",
       title: "Generative AI & Agentic AI",
-      icon: "terminal",
+      icon: "brain",
       items: [
         "Generative AI",
         "Agentic AI",
@@ -107,7 +121,7 @@ const portfolioData = {
     {
       id: "ai-computer-vision",
       title: "AI & Computer Vision",
-      icon: "terminal",
+      icon: "eye",
       items: [
         "Machine Learning",
         "Computer Vision",
@@ -135,7 +149,7 @@ const portfolioData = {
     {
       id: "tools-platforms",
       title: "Development Tools & Platforms",
-      icon: "terminal",
+      icon: "wrench",
       items: [
         "Git",
         "GitHub",
@@ -149,7 +163,7 @@ const portfolioData = {
     {
       id: "se-fundamentals",
       title: "Software Engineering Fundamentals",
-      icon: "code",
+      icon: "layers",
       items: [
         "Full-Stack Web Development",
         "UI/UX Prototyping",
@@ -166,6 +180,8 @@ const portfolioData = {
       title: "Smart MCQ Checker",
       subtitle: "Computer Vision-Based MCQ Evaluation System",
       status: "Ongoing",
+      classification: "Individual Project",
+      filterCategory: "ai-computer-vision",
       projectType: "Individual Project",
       category: "Computer Vision & Full-Stack",
       overview:
@@ -180,8 +196,9 @@ const portfolioData = {
       plannedFeatures: ["React-based web interface for sheet upload and reporting"],
       contribution:
         "Individually designed and implemented the computer vision preprocessing, bubble detection, and scoring pipeline, and developing the React frontend.",
-      image: "",
-      imageAlt: "Smart MCQ Checker project preview",
+      image: smartMCQImage,
+      imageAlt:
+        "Smart MCQ Checker workstation displaying answer-sheet detection and scoring results",
       techStack: ["Python", "OpenCV", "NumPy", "JSON", "CSV", "React"],
       repoUrl: "https://github.com/WathsalaIndeevari/SMART_MCQ_CHECKER",
       liveUrl: "",
@@ -191,6 +208,8 @@ const portfolioData = {
       title: "Hostel Accommodation Management System",
       subtitle: "University Hostel Operations Platform",
       status: "Ongoing",
+      classification: "Group Project",
+      filterCategory: "web-development",
       projectType: "Group Project",
       category: "Full-Stack Web Development",
       overview:
@@ -215,8 +234,10 @@ const portfolioData = {
       id: "blockchain-ai-identity-verification",
       title: "Blockchain-Enhanced AI Identity Verification System",
       subtitle: "University Group Capstone Project",
-      status: "Group Capstone",
-      projectType: "Group Project",
+      status: "Ongoing",
+      classification: "Group Project",
+      filterCategory: "ai-computer-vision",
+      projectType: "University Group Capstone Project",
       category: "AI, Computer Vision & Frontend",
       overview:
         "University group capstone combining AI facial liveness verification with blockchain-backed verification records.",
@@ -228,10 +249,10 @@ const portfolioData = {
         "AI verification workflow integrated with blockchain-backed records",
       ],
       contribution:
-        "Implemented facial liveness detection (blink-based EAR analysis with Python, OpenCV, and MediaPipe) and developed the live-selfie and ID-upload React frontend.",
-      image: "",
+        "Contributed facial liveness detection using blink-based EAR analysis and frontend development for live selfie capture and ID upload.",
+      image: identityVerificationImage,
       imageAlt:
-        "Blockchain-Enhanced AI Identity Verification System project preview",
+        "Identity verification system registration screen with account form and AI verification features",
       techStack: [
         "Python",
         "OpenCV",
@@ -250,23 +271,31 @@ const portfolioData = {
     {
       id: "tripweaver",
       title: "TripWeaver",
-      subtitle: "MCP-Based Multi-Agent Travel Planning Application",
+      subtitle: "MCP-Based Multi-Agent Travel Planner",
       status: "Completed",
+      classification: "Individual Project",
+      filterCategory: "generative-ai",
       projectType: "Generative AI Course Final Project",
       category: "Generative AI & Agentic AI",
       overview:
-        "Multi-agent travel planning application built with FastMCP, LangGraph routing, and FastAPI SSE streaming.",
+        "AI-powered travel planner for hotel and flight searches, travel questions, and mock bookings through specialized agents.",
       description:
-        "A completed Generative AI course final project implementing an agentic multi-agent travel planning application. Features a FastMCP server exposing six tools, a LangGraph workflow with intent routing and conditional execution, FastAPI Server-Sent Events (SSE) streaming, a Gradio interface, and deployment on Render.",
+        "TripWeaver is an AI-powered travel planning assistant built using FastAPI, LangGraph, Model Context Protocol (MCP), and Gradio. It understands travel requests, routes them to specialized AI agents, and supports hotel and flight searches, general travel questions, and mock bookings. The backend streams responses in real time using Server-Sent Events (SSE), while the Gradio frontend provides an interactive chat interface.",
       features: [
-        "FastMCP server providing six specialized travel-planning tools",
-        "LangGraph workflow with intent routing and conditional execution",
-        "FastAPI SSE streaming, Gradio interface, and Render deployment",
+        "MCP server with six tools for structured travel-related operations",
+        "LangGraph workflow with intent routing and specialized AI agents",
+        "Hotel and flight search operations",
+        "General travel question answering",
+        "Mock booking functionality without real-world reservations",
+        "Real-time response streaming using Server-Sent Events (SSE)",
+        "Interactive Gradio chat interface",
+        "Frontend and backend deployed on Render",
       ],
       contribution:
         "Developed the FastMCP tool server, LangGraph multi-agent workflow, streaming FastAPI backend, and Gradio interface.",
-      image: "",
-      imageAlt: "TripWeaver MCP-Based Multi-Agent Travel Planning Application preview",
+      image: tripWeaverImage,
+      imageAlt:
+        "TripWeaver travel-planning chat interface with hotel and flight search prompts",
       techStack: [
         "Python",
         "MCP",
@@ -278,14 +307,18 @@ const portfolioData = {
         "SSE",
         "Render",
       ],
-      repoUrl: "",
-      liveUrl: "",
+      repoUrl:
+        "https://github.com/WathsalaIndeevari/TripWeaver-MCP-Based_Multi-Agent_Travel_Planner",
+      liveUrl:
+        "https://tripweaver-mcp-based-multi-agent-travel-pltr.onrender.com",
     },
     {
       id: "bookwave",
       title: "BookWave",
       subtitle: "Responsive Online Bookstore Website",
       status: "Completed",
+      classification: "Individual Project",
+      filterCategory: "web-development",
       projectType: "Frontend & UI Design Project",
       category: "Frontend Development & UI Design",
       overview:
@@ -305,7 +338,79 @@ const portfolioData = {
         "https://github.com/WathsalaIndeevari/Bookstore_website-BookWave",
       liveUrl: "",
     },
+    {
+      id: "skills-international-student-management",
+      title: "Skills International Student Management System",
+      subtitle: "Desktop Student Administration & Records Application",
+      status: "Completed",
+      classification: "Individual Project",
+      filterCategory: "desktop-application-development",
+      projectType: "Individual Project",
+      category: "Desktop Application Development",
+      overview:
+        "A Windows desktop application developed to streamline student registration, records maintenance, and demographic statistics for Skills International School using C# Windows Forms and SQL Server.",
+      description:
+        "A Windows desktop application developed to modernize student information management at Skills International School. The system replaces manual record-keeping with a centralized graphical interface supporting administrator login, student record management, gender-based filtering, and demographic statistics backed by a relational SQL Server database.",
+      whatIBuilt:
+        "Designed and developed the complete Windows Forms user interface, relational database schema, and backend C# database connectivity across all application modules.",
+      features: [
+        "Welcome screen and administrator credential verification, followed by a centralized dashboard for navigating application modules.",
+        "Add, update, and delete student profiles with personal, contact, parent or guardian, and NIC details, with form clearing and confirmation prompts.",
+        "DataGridView student directory with dynamic All, Male, and Female filters.",
+        "Dashboard statistics for total registered students and male/female enrollment counts.",
+        "Parameterized SQL queries using SqlConnection and SqlCommand connected to the local SQL Server Student database.",
+      ],
+      futureScope: [
+        "Course management",
+        "Exam scoring",
+        "Attendance tracking",
+        "Class timetables",
+      ],
+      screenshots: [
+        {
+          image: skillsInternationalWelcomeImage,
+          imageAlt:
+            "Skills International Student Management System welcome screen with the school's branding and a Next button",
+          caption: "Welcome screen",
+        },
+        {
+          image: skillsInternationalLoginImage,
+          imageAlt:
+            "Skills International administrator login screen with username and password fields",
+          caption: "Administrator login",
+        },
+      ],
+      image: skillsInternationalDashboardImage,
+      imageAlt:
+        "Skills International student management dashboard with student registration, student list, statistics, and module navigation",
+      techStack: [
+        "C#",
+        ".NET Framework",
+        "Windows Forms",
+        "Microsoft SQL Server",
+        "SQL Server Management Studio (SSMS)",
+        "ADO.NET (System.Data.SqlClient)",
+        "Visual Studio 2022",
+      ],
+      repoUrl:
+        "https://github.com/WathsalaIndeevari/SkillsInternational-Student-Management-System-desktop-application",
+      liveUrl: "",
+    },
   ],
+
+  projectShowcase: {
+    featuredProjectId: "tripweaver",
+    filters: [
+      { id: "all", label: "All Projects" },
+      { id: "web-development", label: "Web Development" },
+      { id: "ai-computer-vision", label: "AI & Computer Vision" },
+      { id: "generative-ai", label: "Generative AI" },
+      {
+        id: "desktop-application-development",
+        label: "Desktop Application Development",
+      },
+    ],
+  },
 
   education: [
     {
@@ -422,9 +527,9 @@ const portfolioData = {
     },
     {
       id: "sliit-aiml-engineer",
-      title: "AI/ML Engineer",
+      title: "AI/ML Engineer Program",
       issuer: "SLIIT",
-      category: "Certification",
+      category: "Program",
       date: "",
       description: "",
       credentialUrl: "",
@@ -434,18 +539,19 @@ const portfolioData = {
   volunteering: [
     {
       id: "ieee-wie-susl",
-      organization: "IEEE WIE, Sabaragamuwa University",
+      organization:
+        "IEEE Women in Engineering (WIE) Affinity Group, Sabaragamuwa University of Sri Lanka",
       role: "Design Team Member",
-      period: "2025 – 2026",
+      period: "2025 – Present",
       highlights: [
-        "Graphic and visual design contributions for IEEE Women in Engineering initiatives.",
+        "Created graphic and visual design materials for IEEE WIE initiatives.",
       ],
     },
     {
       id: "rotaract-susl",
       organization: "Rotaract Club of Sabaragamuwa University",
       role: "Member & PR / Content Contributor",
-      period: "",
+      period: "2025 – Present",
       highlights: [
         "Digital content creation",
         "SDG 6 initiative and SDG 1 volunteering",
@@ -465,7 +571,7 @@ const portfolioData = {
       id: "sasnaka-sansada",
       organization: "Sasnaka Sansada Foundation",
       role: "Volunteer Contributor",
-      period: "",
+      period: "2026 – Present",
       highlights: [
         "Editorial and Mass Media Division",
         "Graphic Designing Division",
@@ -474,8 +580,12 @@ const portfolioData = {
   ],
 
   contact: {
-    intro:
-      "Open to Software Engineering and Full-Stack Development internship opportunities. Let’s connect and collaborate.",
+    heading: "Let's Connect",
+    subheading: "Have an opportunity or an interesting idea? Let's talk.",
+    description: [
+      "I'm open to Software Engineering, Full-Stack Development, and AI-related internship opportunities, as well as collaborations on meaningful technology projects.",
+      "Feel free to reach out through email or connect with me on LinkedIn, GitHub, and Medium. I'd be happy to connect and exchange ideas.",
+    ],
     email: "indeevaripg@gmail.com",
     phone: "+94 71 365 8316",
     socials: [

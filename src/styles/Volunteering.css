@@ -1,0 +1,73 @@
+.volunteering-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.volunteering-card {
+  padding: var(--space-lg);
+}
+
+.volunteering-card-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+}
+
+.volunteering-organization {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.volunteering-period {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  background: var(--accent-lavender-soft);
+  color: var(--accent-lavender);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+}
+
+.volunteering-role {
+  margin-top: 0.35rem;
+  color: var(--accent-indigo);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.volunteering-highlights {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: var(--space-md);
+}
+
+.volunteering-highlights li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.volunteering-highlights li::before {
+  position: absolute;
+  top: 0.65em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent-lavender);
+  content: "";
+}
+
+@media (min-width: 680px) {
+  .volunteering-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

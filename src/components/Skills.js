@@ -1,12 +1,26 @@
 import React from "react";
 import portfolioData from "../data/portfolioData";
-import { CodeIcon, DatabaseIcon, TerminalIcon } from "./Icons";
+import {
+  BrainIcon,
+  CodeIcon,
+  DatabaseIcon,
+  EyeIcon,
+  LayersIcon,
+  MonitorIcon,
+  ServerIcon,
+  WrenchIcon,
+} from "./Icons";
 import "../styles/Skills.css";
 
 const categoryIcons = {
   code: CodeIcon,
-  terminal: TerminalIcon,
+  monitor: MonitorIcon,
+  server: ServerIcon,
+  brain: BrainIcon,
+  eye: EyeIcon,
   database: DatabaseIcon,
+  wrench: WrenchIcon,
+  layers: LayersIcon,
 };
 
 function Skills() {
@@ -25,8 +39,9 @@ function Skills() {
             Skills
           </h2>
           <p className="section-subtitle">
-            Core languages, frameworks, and tools I use across web, software,
-            and database development.
+            Languages, frameworks, and tools spanning frontend and backend
+            development, AI, computer vision, databases, and software
+            engineering.
           </p>
         </div>
 

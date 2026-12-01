@@ -1,61 +1,47 @@
 import React from "react";
 import portfolioData from "../data/portfolioData";
-import { ArrowRightIcon, DownloadIcon } from "./Icons";
 import "../styles/About.css";
 
 function About() {
-  const { hero, cv } = portfolioData;
-  const showCvButton = Boolean(cv?.enabled && cv?.filePath);
+  const { about, profileHighlights } = portfolioData;
+  const highlightGroups = [
+    { label: "Strengths", items: profileHighlights.softSkills.slice(0, 3) },
+    { label: "Languages", items: profileHighlights.languages },
+    { label: "Interests", items: profileHighlights.interests },
+  ];
 
   return (
-    <section id="about" className="hero-section" aria-labelledby="hero-heading">
-      <div className="container hero-grid">
-        <div className="hero-content">
-          <p className="hero-greeting">{hero.greeting}</p>
-          <h1 id="hero-heading" className="hero-name">
-            {hero.name}
-          </h1>
-          <p className="hero-role">{hero.role}</p>
-          <p className="hero-bio">{hero.bio}</p>
-          {hero.location ? (
-            <p className="hero-location">{hero.location}</p>
-          ) : null}
-
-          <div className="hero-actions">
-            <a href="#projects" className="btn btn-primary">
-              <span>View Projects</span>
-              <ArrowRightIcon size={17} />
-            </a>
-            <a href="#contact" className="btn btn-secondary">
-              <span>Hire Me</span>
-            </a>
-            {showCvButton ? (
-              <a
-                href={cv.filePath}
-                download={cv.fileName || true}
-                className="btn btn-secondary"
-              >
-                <DownloadIcon size={17} />
-                <span>{cv.label || "Download CV"}</span>
-              </a>
-            ) : null}
-          </div>
+    <section
+      id="about"
+      className="section-shell reveal about-section"
+      aria-labelledby="about-heading"
+    >
+      <div className="container">
+        <div className="section-header">
+          <span className="section-eyebrow">Beyond the Code</span>
+          <h2 id="about-heading" className="section-title">
+            About
+          </h2>
         </div>
 
-        <div className="hero-media">
-          <div className="hero-portrait-wrap">
-            <div className="hero-portrait-glow" aria-hidden="true" />
-            <div className="hero-portrait-ring">
-              <div className="hero-portrait-inner">
-                <img
-                  src={hero.profileImage}
-                  alt={hero.profileImageAlt}
-                  className="hero-portrait-img"
-                  loading="eager"
-                  decoding="async"
-                />
+        <div className="about-content">
+          <div className="about-copy">
+            {about.description.map((paragraph, index) => (
+              <p key={index}>{paragraph}</p>
+            ))}
+          </div>
+
+          <div
+            className="profile-highlights"
+            role="group"
+            aria-label="Profile highlights"
+          >
+            {highlightGroups.map(({ label, items }) => (
+              <div className="profile-highlight" key={label}>
+                <h3>{label}</h3>
+                <p>{items.join(" · ")}</p>
               </div>
-            </div>
+            ))}
           </div>
         </div>
       </div>

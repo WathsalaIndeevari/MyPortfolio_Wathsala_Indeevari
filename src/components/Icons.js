@@ -132,6 +132,66 @@ export function DatabaseIcon({ size = 20, className = "" }) {
   );
 }
 
+export function MonitorIcon({ size = 20, className = "" }) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <rect x="3" y="4" width="18" height="13" rx="2" />
+      <line x1="8" y1="21" x2="16" y2="21" />
+      <line x1="12" y1="17" x2="12" y2="21" />
+    </svg>
+  );
+}
+
+export function ServerIcon({ size = 20, className = "" }) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <rect x="3" y="3" width="18" height="8" rx="2" />
+      <rect x="3" y="13" width="18" height="8" rx="2" />
+      <line x1="7" y1="7" x2="7.01" y2="7" />
+      <line x1="7" y1="17" x2="7.01" y2="17" />
+      <line x1="11" y1="7" x2="17" y2="7" />
+      <line x1="11" y1="17" x2="17" y2="17" />
+    </svg>
+  );
+}
+
+export function BrainIcon({ size = 20, className = "" }) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <path d="M12 5a4 4 0 0 0-7.5 2A4 4 0 0 0 5 14a4 4 0 0 0 7 3z" />
+      <path d="M12 5a4 4 0 0 1 7.5 2A4 4 0 0 1 19 14a4 4 0 0 1-7 3z" />
+      <path d="M12 5v15" />
+    </svg>
+  );
+}
+
+export function EyeIcon({ size = 20, className = "" }) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+      <circle cx="12" cy="12" r="3" />
+    </svg>
+  );
+}
+
+export function WrenchIcon({ size = 20, className = "" }) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3z" />
+    </svg>
+  );
+}
+
+export function LayersIcon({ size = 20, className = "" }) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <path d="m12 3 9 5-9 5-9-5z" />
+      <path d="m3 12 9 5 9-5" />
+      <path d="m3 16 9 5 9-5" />
+    </svg>
+  );
+}
+
 export function GraduationCapIcon({ size = 20, className = "" }) {
   return (
     <svg {...baseProps(size, className)}>
@@ -176,6 +236,23 @@ export function LinkedInIcon({ size = 18, className = "" }) {
       aria-hidden="true"
     >
       <path d="M20.447 20.452h-3.554v-5.569c0-1.328-0.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h0.046c0.477-0.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-0.926-2.063-2.065 0-1.138 0.92-2.063 2.063-2.063 1.14 0 2.064 0.925 2.064 2.063 0 1.139-0.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C0.792 0 0 0.774 0 1.729v20.542C0 23.227 0.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 0.774 23.2 0 22.222 0h0.003z" />
+    </svg>
+  );
+}
+
+export function MediumIcon({ size = 18, className = "" }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+    >
+      <ellipse cx="6" cy="12" rx="5" ry="7" />
+      <ellipse cx="17" cy="12" rx="2.5" ry="7" />
+      <ellipse cx="22" cy="12" rx="1" ry="6" />
     </svg>
   );
 }

@@ -1,10 +1,12 @@
 import React, { useEffect } from "react";
 import Header from "./components/Header";
+import Hero from "./components/Hero";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Education from "./components/Education";
 import Achievements from "./components/Achievements";
+import Volunteering from "./components/Volunteering";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -41,11 +43,13 @@ function App() {
       </a>
       <Header />
       <main id="main-content">
+        <Hero />
         <About />
         <Skills />
         <Projects />
         <Education />
         <Achievements />
+        <Volunteering />
         <Contact />
       </main>
       <Footer />

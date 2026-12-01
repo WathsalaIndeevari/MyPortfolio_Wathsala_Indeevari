@@ -166,3 +166,14 @@
     display: none;
   }
 }
+
+@media (min-width: 860px) and (max-width: 1020px) {
+  .site-nav {
+    gap: 0.1rem;
+  }
+
+  .site-nav-link {
+    padding-inline: 0.45rem;
+    font-size: var(--text-xs);
+  }
+}
